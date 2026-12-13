@@ -61,15 +61,17 @@
         '<path d="M22 34 q10 -8 22 -6" stroke="#D9CBB0" stroke-width="3" fill="none" stroke-linecap="round"/>');
     },
     gitarr: function () {
+      /* a whole guitar: long neck with frets and six strings, body with a waist and a sound hole */
       return svg(
-        '<path d="M62 30 l10 -10" stroke="' + MORK + '" stroke-width="4"/>' +
-        '<rect x="64" y="12" width="12" height="14" rx="3" fill="#6B4A2F" transform="rotate(45 70 19)"/>' +
-        '<path d="M58 36 L42 52" stroke="#6B4A2F" stroke-width="7" stroke-linecap="round"/>' +
-        '<path d="M20 62 a18 18 0 1 0 36 0 a18 18 0 1 0 -36 0" fill="' + TRÄ + '" stroke="#8C6A3C" stroke-width="2"/>' +
-        '<path d="M30 50 a13 13 0 1 0 26 0 a13 13 0 1 0 -26 0" fill="' + TRÄ + '" stroke="#8C6A3C" stroke-width="2"/>' +
-        '<circle cx="40" cy="62" r="7" fill="#4A3728"/>' +
-        '<path d="M40 55 v-16 M46 57 l4 -14 M34 57 l-4 -14" stroke="' + VIT + '" stroke-width="1.4" opacity=".8"/>' +
-        '<rect x="24" y="76" width="34" height="7" rx="3" fill="#6B4A2F"/>');
+        '<g transform="translate(50 52) rotate(32) scale(.9) translate(-50 -50)">' +
+        '<rect x="46" y="10" width="8" height="44" rx="1.5" fill="#6B4A2F"/>' +
+        '<rect x="43.5" y="1" width="13" height="11" rx="2.5" fill="#4A3728"/>' +
+        '<path d="M46 20 h8 M46 28 h8 M46 36 h8 M46 44 h8" stroke="' + LJUS + '" stroke-width="1"/>' +
+        '<path d="M50 46 C60 46 64 50 64 56 C64 60 61 62 61 64 C61 66 71 68 71 79 C71 89 61 94 50 94 C39 94 29 89 29 79 C29 68 39 66 39 64 C39 62 36 60 36 56 C36 50 40 46 50 46 Z" fill="' + TRÄ + '" stroke="#8C6A3C" stroke-width="2"/>' +
+        '<circle cx="50" cy="66" r="6.5" fill="#4A3728"/>' +
+        '<rect x="42" y="80" width="16" height="4" rx="1.5" fill="#4A3728"/>' +
+        '<path d="M47.5 6 V82 M48.5 6 V82 M49.5 6 V82 M50.5 6 V82 M51.5 6 V82 M52.5 6 V82" stroke="' + VIT + '" stroke-width=".45" opacity=".9"/>' +
+        '</g>' + skugga(88));
     },
     xylofon: function () {
       const färger = [RÖD, '#E08A3C', GUL, GRÖN, BLÅ];
@@ -86,14 +88,19 @@
         '<circle cx="71" cy="18" r="5" fill="' + RÖD + '"/>');
     },
     violin: function () {
+      /* upright violin: scroll, fingerboard, two bouts with a waist, f-holes, bridge – and the bow beside it */
       return svg(
-        '<path d="M62 20 l12 -8" stroke="#6B4A2F" stroke-width="6" stroke-linecap="round"/>' +
-        '<rect x="60" y="18" width="12" height="20" rx="3" fill="#6B4A2F" transform="rotate(28 66 28)"/>' +
-        '<path d="M54 40 q-10 4 -14 14 q-4 10 4 14 q6 3 6 10 q0 8 -8 10 q-10 3 -14 -6 q-4 -9 2 -18 q5 -8 14 -10 q8 -2 10 -14z" fill="' + TRÄ + '" stroke="#8C6A3C" stroke-width="2"/>' +
-        '<path d="M40 56 q4 8 0 14" stroke="' + MORK + '" stroke-width="2" fill="none"/>' +
-        '<path d="M30 58 q4 8 0 14" stroke="' + MORK + '" stroke-width="2" fill="none"/>' +
-        '<path d="M22 30 l52 56" stroke="' + MORK + '" stroke-width="3" stroke-linecap="round"/>' +
-        '<circle cx="60" cy="46" r="3" fill="' + MORK + '"/>');
+        '<path d="M82 12 L72 90" stroke="#6B4A2F" stroke-width="3" stroke-linecap="round"/>' +
+        '<path d="M86 14 L77 88" stroke="#E9E1CF" stroke-width="1.6"/>' +
+        '<path d="M82 12 l4 2 M72 90 l5 -2" stroke="#6B4A2F" stroke-width="3" stroke-linecap="round"/>' +
+        '<path d="M44 34 C34 34 30 38 30 45 C30 51 35 53 35 57 C35 61 26 63 26 73 C26 83 34 88 44 88 C54 88 62 83 62 73 C62 63 53 61 53 57 C53 53 58 51 58 45 C58 38 54 34 44 34 Z" fill="' + TRÄ + '" stroke="#8C6A3C" stroke-width="2"/>' +
+        '<path d="M37 61 q-3 4 0 7 q3 3 0 7 M51 61 q3 4 0 7 q-3 3 0 7" stroke="' + MORK + '" stroke-width="1.8" fill="none" stroke-linecap="round"/>' +
+        '<rect x="41" y="14" width="6" height="58" rx="2" fill="' + MORK + '"/>' +
+        '<circle cx="44" cy="10" r="4.5" fill="#6B4A2F"/>' +
+        '<path d="M38 16 h4 M46 16 h4 M38 22 h4 M46 22 h4" stroke="#6B4A2F" stroke-width="2.4" stroke-linecap="round"/>' +
+        '<rect x="38" y="73" width="12" height="3" rx="1" fill="' + LJUS + '"/>' +
+        '<path d="M41 78 h6 l-1 8 h-4 z" fill="' + MORK + '"/>' +
+        '<path d="M42.5 14 V80 M45.5 14 V80" stroke="' + VIT + '" stroke-width=".7" opacity=".85"/>');
     },
     trumpet: function () {
       return svg(

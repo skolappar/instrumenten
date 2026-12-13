@@ -65,7 +65,7 @@ window.INST = (function () {
       niva: 1, ljud: 'xylofon', ratt: 'xylofon',
       fraga: 'Lyssna!',
       talaFraga: 'Lyssna. Vilket instrument låter?',
-      rattText: 'Xylofonen! Du slår på metallbitarna.',
+      rattText: 'Xylofonen! Du slår på träbitarna med små klubbor.',
       hint: 'Du slår på rader av korta bitar.',
       kort: [K.xylofon, K.flojt, K.trumma]
     },
